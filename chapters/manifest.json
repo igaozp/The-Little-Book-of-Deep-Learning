@@ -1,0 +1,79 @@
+[
+  {
+    "slug": "00-foreword",
+    "title": "Foreword",
+    "start": 8,
+    "end": 9,
+    "paragraphs": 9
+  },
+  {
+    "slug": "01-machine-learning",
+    "title": "1 Machine Learning",
+    "start": 11,
+    "end": 19,
+    "paragraphs": 29
+  },
+  {
+    "slug": "02-efficient-computation",
+    "title": "2 Efficient Computation",
+    "start": 20,
+    "end": 24,
+    "paragraphs": 15
+  },
+  {
+    "slug": "03-training",
+    "title": "3 Training",
+    "start": 25,
+    "end": 56,
+    "paragraphs": 91
+  },
+  {
+    "slug": "04-model-components",
+    "title": "4 Model Components",
+    "start": 58,
+    "end": 97,
+    "paragraphs": 140
+  },
+  {
+    "slug": "05-architectures",
+    "title": "5 Architectures",
+    "start": 98,
+    "end": 115,
+    "paragraphs": 72
+  },
+  {
+    "slug": "06-prediction",
+    "title": "6 Prediction",
+    "start": 117,
+    "end": 137,
+    "paragraphs": 54
+  },
+  {
+    "slug": "07-synthesis",
+    "title": "7 Synthesis",
+    "start": 138,
+    "end": 145,
+    "paragraphs": 25
+  },
+  {
+    "slug": "08-the-compute-schism",
+    "title": "8 The Compute Schism",
+    "start": 146,
+    "end": 157,
+    "paragraphs": 39
+  },
+  {
+    "slug": "09-the-missing-bits",
+    "title": "The missing bits",
+    "start": 158,
+    "end": 163,
+    "paragraphs": 15
+  },
+  {
+    "slug": "10-bibliography",
+    "title": "Bibliography",
+    "start": 164,
+    "end": 175,
+    "paragraphs": 36
+  }
+]
